@@ -233,3 +233,16 @@ if (passMark >= 50) {
 } else {
   console.log("You passed");
 }
+
+/*functions and loop
+Create a function called count_numbers().
+Inside the function, use a loop to display the numbers 1 to 5.
+Call the function to run the program.*/
+
+
+function count_numbers() {
+  for (let i = 1; i<= 10;  i++) {
+    console.log(i);
+  }
+}
+count_numbers();
