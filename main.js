@@ -145,7 +145,7 @@ let num = 45.6789;
 console.log(num.toFixed(2));
 
 /*Write a program that converts the string "200" into a number and adds 50 to it.*/
-let string = 200;
+let string = "200";
 let numb = parseInt(string);
 console.log(numb + 50);
 
@@ -229,9 +229,9 @@ if (score <= 49) {
 
 let passMark = 50;
 if (passMark >= 50) {
-  console.log("You failed");
-} else {
   console.log("You passed");
+} else {
+  console.log("You failed");
 }
 
 /*functions and loop
