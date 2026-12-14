@@ -79,7 +79,7 @@ class BankAccount {
   }
 
   deposit(amount) {
-    this.balnce += amount;
+    this.balance += amount;
   }
 
   withdraw(amount) {
